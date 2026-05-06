@@ -1,0 +1,5 @@
+location            = "Central India"
+resource_group_name = "Rohan-rg"
+vm_name             = "rohan-vm"
+admin_username      = "azureuser"
+admin_password      = "Password@1234"
